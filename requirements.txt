@@ -1,0 +1,12 @@
+pandas>=2.0
+numpy>=1.26
+python-dotenv>=1.0
+requests>=2.31
+openai>=1.0
+langchain-core>=0.3.58,<2.0.0
+langchain-openai>=0.1.0
+langgraph>=0.1.0
+sentence-transformers>=2.2
+pytesseract>=0.3
+Pillow>=10.0
+PyMuPDF>=1.23
